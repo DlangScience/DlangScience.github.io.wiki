@@ -12,7 +12,7 @@ issues are tracked separately within the respective Github site and each project
 can be forked and cloned separately. The mild exception to this concerns
 user and API documentation, as outlined in the documentation section below.
 
-### Guidelines for package owners
+### Guidelines for package owners/maintainers
 
 * instructions needed ...
 * DUB usage instructions/pointers needed(?)
