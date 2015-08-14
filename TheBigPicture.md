@@ -2,6 +2,9 @@
 
 A page for collecting ideas about the overall setup of the DlangScience project.
 
+A bit of background: John Colvin's presentation "D is for Science" at DConf 2015:  
+https://www.youtube.com/watch?v=edjrSDjkfko.
+
 **The big picture** (by @John-Colvin): 
 
 https://dl.dropboxusercontent.com/u/910836/DlangScience.svg (Not all dependencies shown.)
